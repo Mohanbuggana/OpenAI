@@ -1,6 +1,6 @@
 # AIVideoMarketing
 
-A responsive React, TypeScript and Vite website for an AI-powered video and digital marketing studio. The site includes home, demo library, services, agents, AI Studio, portfolio, about and contact experiences.
+A responsive React, TypeScript and Vite website for an AI-powered video and digital marketing studio. The site includes home, demo library, services, six dedicated communications/brand/technology service pages, agents, AI Studio, portfolio, about and contact experiences.
 
 ## Requirements
 
@@ -41,8 +41,8 @@ src/
   app/                 Router and app composition
   components/          Shared layout and video UI
   core/                Environment configuration
-  data/                Centralized sample content
-  features/            Marketing pages, studio and contact
+  data/                Centralized sample content and service catalogues
+  features/            Marketing pages, service details, studio and contact
   hooks/               Shared page metadata
   services/            API and video-generation adapters
   test/                Focused content integrity tests
@@ -51,5 +51,6 @@ src/
 ## Notes
 
 - Styling uses a small set of reusable layout and UI components with Tailwind CSS available through the Vite plugin; the custom design system lives in `src/styles.css`.
+- The shared visual palette uses warm charcoal, cream, terracotta, honey and sage accents throughout the site.
 - Images are loaded from Unsplash and require an internet connection.
 - No database, authentication or real video-generation credentials are included.
