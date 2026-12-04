@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f4ed" />
+    <meta
+      name="description"
+      content="Find your people and your next favorite thing. Discover thoughtful events happening near you."
+    />
+    <title>Goodtime — Make a little time for life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement-spark" aria-hidden="true">✳</span>
+      Your city is better when you get out there.
+      <a href="#events">Find your next thing <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Goodtime home">
+        goodtime<span class="wordmark-dot">.</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#events">Explore events</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">Our thing</a>
+      </nav>
+      <a class="header-cta" href="#events">Find your people <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="app">
+      <section class="hero page-width" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> GOOD PEOPLE. GOOD PLANS.</div>
+          <h1>Make a little<br />time for <span>life.</span></h1>
+          <p class="hero-description">
+            The tiny gigs, big ideas, long lunches, and happy accidents that make a city feel like yours.
+          </p>
+          <a class="button button-dark hero-button" href="#events">
+            Find your next thing <span class="button-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="hero-social-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span class="avatar avatar-one">J</span>
+              <span class="avatar avatar-two">M</span>
+              <span class="avatar avatar-three">A</span>
+              <span class="avatar avatar-four">S</span>
+            </div>
+            <p><strong>12k+</strong> people found their people</p>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Friends at an outdoor music event">
+          <div class="hero-photo"></div>
+          <div class="hero-photo-tag"><span>✳</span> REAL LIFE, RIGHT THIS WAY</div>
+          <div class="hero-note">
+            <span class="note-top">UP NEXT</span>
+            <strong>Good things<br />happen outside.</strong>
+            <span class="note-bottom">Brooklyn · This Saturday</span>
+            <a href="#event/sunset-sessions" aria-label="Explore Sunset Sessions">↗</a>
+          </div>
+          <div class="hero-sticker" aria-hidden="true"><span>GO<br />MAKE<br />A PLAN</span><b>✳</b></div>
+        </div>
+        <div class="hero-side-note" aria-hidden="true">LESS SCROLLING. MORE STORIES.</div>
+      </section>
+
+      <section class="discovery page-width" id="events">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> OUT THERE, RIGHT NOW</div>
+            <h2>Plans worth <span>leaving home for.</span></h2>
+          </div>
+          <a class="text-link desktop-link" href="#events">All the good stuff <span>↗</span></a>
+        </div>
+
+        <div class="discovery-tools">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">Search events</span>
+            <input id="event-search" type="search" placeholder="Try “live music” or “Brooklyn”" />
+            <kbd>⌘ K</kbd>
+          </label>
+          <div class="date-pill"><span aria-hidden="true">◷</span> This week <span class="chevron">⌄</span></div>
+        </div>
+
+        <div class="category-list" id="categories" aria-label="Filter by event category">
+          <button class="category-chip active" type="button" data-category="All">All the good stuff</button>
+          <button class="category-chip" type="button" data-category="Music">♫ &nbsp;Music</button>
+          <button class="category-chip" type="button" data-category="Food">⌁ &nbsp;Food & drink</button>
+          <button class="category-chip" type="button" data-category="Arts">✳ &nbsp;Arts & culture</button>
+          <button class="category-chip" type="button" data-category="Outdoors">☼ &nbsp;Outdoors</button>
+          <button class="category-chip" type="button" data-category="Wellness">♡ &nbsp;Wellness</button>
+        </div>
+
+        <div class="results-line" aria-live="polite">
+          <span id="results-count">Handpicked for your week</span>
+          <span class="results-location"><span aria-hidden="true">⌖</span> Brooklyn, NY <span class="chevron">⌄</span></span>
+        </div>
+        <div class="event-grid" id="event-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">✳</span>
+          <h3>No plans found (yet).</h3>
+          <p>Try a different search or pick another category.</p>
+          <button class="button button-dark" id="clear-filters" type="button">Clear filters</button>
+        </div>
+        <div class="more-events">
+          <span>Good plans are better shared.</span>
+          <a class="button button-outline" href="mailto:hello@goodtime.example">Tell a friend <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="host-banner" id="about">
+        <div class="host-banner-inner page-width">
+          <div class="host-spark" aria-hidden="true">✳</div>
+          <div>
+            <span class="eyebrow">MADE BY PEOPLE, FOR PEOPLE</span>
+            <h2>Got a good thing<br />going on?</h2>
+            <p>Bring your people together. We’ll help with the rest.</p>
+          </div>
+          <a class="button button-lime" href="mailto:hello@goodtime.example">Host with us <span aria-hidden="true">↗</span></a>
+          <div class="banner-doodle" aria-hidden="true">good<br />things<br />grow here ↗</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main page-width">
+        <div class="footer-brand">
+          <a class="wordmark wordmark-light" href="#home">goodtime<span class="wordmark-dot">.</span></a>
+          <p>Less scrolling.<br />More stories to tell.</p>
+        </div>
+        <div class="footer-links">
+          <div><span class="footer-label">GET OUT THERE</span><a href="#events">Explore events</a><a href="#categories">Browse categories</a></div>
+          <div><span class="footer-label">MAKE A THING</span><a href="mailto:hello@goodtime.example">Host an event</a><a href="mailto:hello@goodtime.example">Get in touch</a></div>
+          <div><span class="footer-label">FOLLOW THE FUN</span><a href="https://www.instagram.com/">Instagram ↗</a><a href="https://www.tiktok.com/">TikTok ↗</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom page-width"><span>© <span id="current-year"></span> Goodtime. Made for being there.</span><span>Brooklyn, NY <span class="footer-heart">♥</span></span></div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div id="modal-root"></div>
+  </body>
+</html>
