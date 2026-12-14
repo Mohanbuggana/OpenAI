@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { NavLink, Outlet, Link } from 'react-router-dom';
+import { ChatWidget } from '../chat/ChatWidget';
 
 const navigation = [
   { label: 'Home', to: '/' },
@@ -38,6 +39,7 @@ export function SiteLayout() {
         </div>
         <div className="footer-bottom"><span>© {new Date().getFullYear()} AIVideoMarketing Studio</span><span>Independent by nature. Intelligent by design.</span><a href="#main-content">Back to top ↑</a></div>
       </footer>
+      <ChatWidget />
     </>
   );
 }

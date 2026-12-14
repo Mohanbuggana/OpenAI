@@ -52,5 +52,6 @@ src/
 
 - Styling uses a small set of reusable layout and UI components with Tailwind CSS available through the Vite plugin; the custom design system lives in `src/styles.css`.
 - The shared visual palette uses warm charcoal, cream, terracotta, honey and sage accents throughout the site.
+- A fixed chat widget offers quick navigation and a clearly labeled local demo conversation; it does not claim to send messages to the team.
 - Images are loaded from Unsplash and require an internet connection.
 - No database, authentication or real video-generation credentials are included.

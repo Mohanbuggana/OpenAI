@@ -1,0 +1,21 @@
+# StockUPnews Implementation Checklist
+
+- [x] Repository inspected
+- [x] Existing work left unchanged
+- [x] Product architecture documented
+- [x] Docker Compose foundation
+- [x] FastAPI health and news endpoints
+- [ ] PostgreSQL/Alembic data model
+- [ ] Seed official sources
+- [ ] 30-minute global schedule
+- [ ] RSS/Atom ingestion and deduplication
+- [ ] Google OIDC authentication
+- [x] Responsive dashboard
+- [x] Search, filters and pagination
+- [ ] Watchlist, bookmarks and read state
+- [x] Admin source management
+- [x] Loading, empty and error states
+- [x] Frontend unit tests
+- [ ] Backend integration tests
+- [ ] E2E coverage
+- [ ] Deployment and operations documentation
