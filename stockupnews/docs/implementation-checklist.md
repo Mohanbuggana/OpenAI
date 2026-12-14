@@ -6,9 +6,9 @@
 - [x] Docker Compose foundation
 - [x] FastAPI health and news endpoints
 - [ ] PostgreSQL/Alembic data model
-- [ ] Seed official sources
-- [ ] 30-minute global schedule
-- [ ] RSS/Atom ingestion and deduplication
+- [x] Configure official feed sources
+- [ ] Durable 30-minute background schedule (current API uses a 30-minute in-memory cache)
+- [x] Live RSS/Atom retrieval and request-level deduplication
 - [ ] Google OIDC authentication
 - [x] Responsive dashboard
 - [x] Search, filters and pagination
@@ -16,6 +16,6 @@
 - [x] Admin source management
 - [x] Loading, empty and error states
 - [x] Frontend unit tests
-- [ ] Backend integration tests
+- [x] Backend feed parsing and API tests
 - [ ] E2E coverage
 - [ ] Deployment and operations documentation

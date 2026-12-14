@@ -12,15 +12,14 @@ The MVP uses a modular monolith:
 - FastAPI backend
 - PostgreSQL for durable application data
 - Redis/Celery-ready configuration for scheduled workers
-- Seed-backed APIs for the local demo, with SQLAlchemy migration path documented
 
-This checkpoint implements the complete responsive product shell and safe, typed API contracts. Production feed ingestion and Google OIDC integration are wired behind explicit configuration rather than simulated as live data.
+The API retrieves live SEBI and RBI RSS/Atom feeds on request, normalizes feed metadata, and caches results in process for 30 minutes. Refresh bypasses the cache. Feed failures are isolated and returned as per-source status. PostgreSQL persistence, a background scheduler and Google OIDC remain future work.
 
 ## Data boundaries
 
 - News metadata is stored separately from source content.
 - Original URLs are never rewritten or copied to a publisher-paywall bypass.
-- All persisted timestamps are UTC.
+- API timestamps are UTC.
 - IST display is handled at the UI/API formatting boundary.
 - External feed URLs must be HTTP(S), validated and protected against private/internal network targets.
 
@@ -30,8 +29,7 @@ Protected user actions require an authenticated user ID. Admin routes require `a
 
 ## Next implementation phases
 
-1. Replace seed responses with SQLAlchemy repositories and Alembic migrations.
-2. Add RSS/Atom ingestion, conditional HTTP requests and source run history.
-3. Add Celery beat scheduling and Redis locks.
-4. Add Google OIDC and secure server-managed sessions.
-5. Add PostgreSQL full-text search and complete E2E coverage.
+1. Persist source configuration, feed items and sync history using SQLAlchemy/Alembic.
+2. Add conditional HTTP requests and a Celery beat schedule with Redis locks.
+3. Add Google OIDC and secure server-managed sessions.
+4. Add PostgreSQL full-text search and complete E2E coverage.
