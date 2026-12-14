@@ -1,0 +1,21 @@
+# StockUPnews Implementation Checklist
+
+- [x] Repository inspected
+- [x] Existing work left unchanged
+- [x] Product architecture documented
+- [x] Docker Compose foundation
+- [x] FastAPI health and news endpoints
+- [ ] PostgreSQL/Alembic data model
+- [x] Configure official feed sources
+- [ ] Durable 30-minute background schedule (current API uses a 30-minute in-memory cache)
+- [x] Live RSS/Atom retrieval and request-level deduplication
+- [ ] Google OIDC authentication
+- [x] Responsive dashboard
+- [x] Search, filters and pagination
+- [ ] Watchlist, bookmarks and read state
+- [x] Admin source management
+- [x] Loading, empty and error states
+- [x] Frontend unit tests
+- [x] Backend feed parsing and API tests
+- [ ] E2E coverage
+- [ ] Deployment and operations documentation
